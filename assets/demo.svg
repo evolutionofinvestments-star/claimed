@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<rect width="1280" height="640" fill="#0d1117"/>
+<text x="48" y="90" font-size="64" font-weight="bold" fill="#ffffff" font-family="monospace">claimed</text>
+<text x="48" y="140" font-size="28" fill="#8b949e" font-family="monospace">Did your agent actually do what it claimed?</text>
+<text x="48" y="210" font-size="24" fill="#e6edf3" font-family="monospace">✗ Claimed tests pass — last test run was BEFORE the final ed</text><text x="48" y="254" font-size="24" fill="#e6edf3" font-family="monospace">⚠ 1 changed file(s) were never touched by an edit tool</text><text x="48" y="298" font-size="24" fill="#e6edf3" font-family="monospace">⚠ Session touched secret-looking files</text>
+<text x="48" y="590" font-size="36" font-weight="bold" fill="#f85149" font-family="monospace">CLAIM NOT PROVEN · 41/100</text>
+</svg>
